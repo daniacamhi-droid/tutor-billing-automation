@@ -1,0 +1,7 @@
+Parent name,Phone,Kid,Private / Group,Last name (for Grow),Calendar line,Payment method,Parent email,Price per lesson (ILS)
+Maya Levi,050-000-0001,Noam,Private,Levi,Noam (Maya Levi),Grow,maya.levi@example.com,150
+Yoav Cohen,050-000-0002,Tamar,Group,Cohen,Tamar (Yoav Cohen),Grow,yoav.cohen@example.com,90
+Rachel Mizrahi,050-000-0003,Itai,Group,Mizrahi,Itai (Rachel Mizrahi),Alternative method,rachel.mizrahi@example.com,90
+Daniel Peretz,050-000-0004,Shira,Private,Peretz,Shira (Daniel Peretz),Grow,daniel.peretz@example.com,150
+Hila Biton,050-000-0005,Eitan,Group,Biton,Eitan (Hila Biton),Grow,hila.biton@example.com,90
+Hila Biton,050-000-0005,Romi,Group,Biton,Romi (Hila Biton),Grow,hila.biton@example.com,90
