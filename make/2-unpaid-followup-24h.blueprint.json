@@ -37,7 +37,7 @@
         ],
         "sortOrder": "asc",
         "valueRenderOption": "UNFORMATTED_VALUE",
-        "dateTimeRenderOption": "SERIAL_NUMBER"
+        "dateTimeRenderOption": "FORMATTED_STRING"
       },
       "metadata": {
         "designer": {
@@ -59,8 +59,8 @@
           [
             {
               "a": "{{1.`16`}}",
-              "o": "number:less",
-              "b": "{{timestamp / 86400 + 25569 - 1}}"
+              "o": "date:less",
+              "b": "{{addHours(now; -23)}}"
             }
           ]
         ]
